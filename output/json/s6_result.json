@@ -1,0 +1,38 @@
+{
+  "ring_style": "halo_ring",
+  "stl_path": "output/stl/ring.stl",
+  "success": true,
+  "elapsed_sec": 1.88,
+  "error": null,
+  "plan_steps": 5,
+  "plan_warnings": [],
+  "metadata": {
+    "side_view_id": 0,
+    "top_view_id": 2,
+    "scale_side_mm_per_px": 0.0659,
+    "scale_top_mm_per_px": 0.0369,
+    "inner_radius_mm": 8.5,
+    "void_centre_px": [
+      255.8939,
+      274.2009
+    ],
+    "void_radius_px": 129.0379,
+    "ring_topology": "halo_ring",
+    "components_found": {
+      "head": {
+        "center_stone": true,
+        "prongs": true,
+        "halo": true,
+        "gallery": true,
+        "bridge": true
+      },
+      "shank": {
+        "band": true,
+        "shoulder": true,
+        "side_stones": true
+      }
+    },
+    "schema_version": "5.0",
+    "stage": "s6_execute"
+  }
+}

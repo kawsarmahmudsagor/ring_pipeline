@@ -1,0 +1,15 @@
+[s1][INFO ] side = img0  (explicit)
+[s1][INFO ] top  = img2  (explicit)
+[s1][INFO ] side 8 ann  |  top 14 ann
+[s1][INFO ] void centre=(247,274)  R=104.4px  scale_s=0.08142 mm/px
+[s1][INFO ] band thickness=2.11 mm  outer_r=10.61
+[s1][INFO ] scale_t=0.02112 mm/px  top origin=(247,266)
+[s1][OK   ] band  inner_r=8.5  thickness=2.11
+[s1][WARN ] shoulder y_bot clamped 8.21 -> 10.61
+[s1][WARN ] shoulder y_bot clamped 7.98 -> 10.61
+[s1][OK   ] shoulder  y_mid=11.49  h=1.75  ann=2
+[s1][OK   ] center_stone  pos=(0.15,15.51,0.00)  h=4.58
+[s1][OK   ] prongs  count=6  Y=14.40
+[s1][WARN ] gallery not annotated — inferred at y=12.51
+[s1][OK   ] written → output/json/s1_components.json
+[s1][INFO ] topology: cathedral

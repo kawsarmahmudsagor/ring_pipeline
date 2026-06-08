@@ -1,0 +1,15 @@
+[s4][─────]  Constraint Solver ────────────────────────────────────────
+[s4][OK   ] band  inner=8.5  t=1.8487  outer=10.3487
+[s4][OK   ] center_stone  r=3.045  h=2.7765  y=11.7369
+[s4][WARN ] prongs.height_mm 0.833 → enforced to 2.915
+[s4][OK   ] prongs  count=4  h=2.9153  tip_y=13.264
+[s4][WARN ] halo.outer_half_x_mm 2.834 → enforced to 3.845
+[s4][OK   ] halo  hx=3.845  hz=5.4287  frame_h=2.4075
+[s4][OK   ] gallery  h=1.8464  w=9.7234  y=11.2719
+[s4][OK   ] bridge  w=6.3086  h=1.0184
+[s4][WARN ] shoulder.width_mm 3.712 → enforced to 13.817
+[s4][OK   ] shoulder  h=1.799  w=13.817  d=5.5907
+[s4][WARN ] side_stones span 1.7535 → 1.619
+[s4][WARN ] side_stones.stone_radius_mm 0.55 → 0.450
+[s4][OK   ] side_stones  r=0.4497  span=1.6191
+[s4][OK   ] written → output/json/s4_solved.json

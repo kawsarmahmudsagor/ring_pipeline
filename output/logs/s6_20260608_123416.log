@@ -1,0 +1,12 @@
+[s6][─────]  FreeCAD Execution ────────────────────────────────────────
+[s6][INFO ] ring_style=cathedral  steps=6  stl=output/stl/ring.stl
+[s6][INFO ] script written → C:\Users\BS23-DESKTOP-00038\Downloads\ring_pipeline\ring_pipeline\output\stl\ring_freecad_bxxmfx17.py
+[s6][INFO ] running: FreeCADCmd C:\Users\BS23-DESKTOP-00038\Downloads\ring_pipeline\ring_pipeline\output\stl\ring_freecad_bxxmfx17.py
+[s6][ERROR] FreeCAD FAILED after 0.0s:
+[s6][ERROR]   FreeCADCmd not found at 'FreeCADCmd'.
+[s6][ERROR]   Install FreeCAD and make sure FreeCADCmd is on PATH, or set
+[s6][ERROR]   FREECADCMD in config.py to the full path, e.g.:
+[s6][ERROR]     /usr/lib/freecad/bin/FreeCADCmd          (Linux)
+[s6][ERROR]     /Applications/FreeCAD.app/Contents/MacOS/FreeCADCmd  (macOS)
+[s6][ERROR]     C:\Program Files\FreeCAD\bin\FreeCADCmd.exe          (Windows)
+[s6][OK   ] result written → output\json\s6_result.json

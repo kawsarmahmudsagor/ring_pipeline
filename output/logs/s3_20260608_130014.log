@@ -1,0 +1,11 @@
+[s3][─────]  Approximate 3D Dimensions ────────────────────────────────
+[s3][INFO ] topology: halo_ring
+[s3][OK   ] center_stone  d=3.66mm  h=2.78mm
+[s3][OK   ] prongs  count=4  r=0.487mm
+[s3][OK   ] halo  hx=2.83
+[s3][OK   ] gallery  h=1.85mm
+[s3][OK   ] bridge  w=6.31mm
+[s3][OK   ] band  inner_r=8.50  t=1.85mm
+[s3][OK   ] shoulder  h=1.80mm  w=3.71mm
+[s3][OK   ] side_stones  r=0.55mm
+[s3][OK   ] written → output/json/s3_approx.json

@@ -1,0 +1,21 @@
+# ring_pipeline/requirements.txt
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# Everything else (argparse, json, math, pathlib, subprocess, tempfile,
+# collections, datetime, re, sys, os, time, copy) is Python stdlib — no
+# install needed.
+#
+# FreeCAD is NOT pip-installable. Install it at the OS level:
+#   Linux:   sudo apt install freecad
+#   macOS:   brew install --cask freecad
+#   Windows: https://www.freecad.org/downloads.php
+#   Then set FREECADCMD in config.py if FreeCADCmd is not on PATH.
+#
+# Ollama is also NOT a Python package. Install it at:
+#   https://ollama.com/download
+#   Then pull your model:  ollama pull gemma2
+
+numpy>=1.24
+requests>=2.28

@@ -1,0 +1,10 @@
+[s4][─────]  Constraint Solver ────────────────────────────────────────
+[s4][OK   ] band  inner=8.5  t=2.1123  outer=10.6123
+[s4][OK   ] center_stone  r=3.045  h=4.5768  y=12.9007
+[s4][WARN ] prongs.height_mm 1.373 → enforced to 4.806
+[s4][WARN ] prong positions rebuilt (4 → 6)
+[s4][OK   ] prongs  count=6  h=4.8056  tip_y=15.4179
+[s4][OK   ] gallery  h=0.3  w=21.2246  y=10.7623
+[s4][WARN ] shoulder.width_mm 4.146 → enforced to 10.835
+[s4][OK   ] shoulder  h=1.7457  w=10.8354  d=1.876
+[s4][OK   ] written → output/json/s4_solved.json

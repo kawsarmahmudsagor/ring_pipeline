@@ -1,0 +1,32 @@
+[s6][─────]  FreeCAD Execution ────────────────────────────────────────
+[s6][INFO ] ring_style=halo_ring  steps=5  stl=output/stl/ring.stl
+[s6][INFO ] script written → C:\Users\BS23-DESKTOP-00038\Downloads\ring_pipeline\ring_pipeline\output\stl\ring_freecad_rp9j5pjf.py
+[s6][INFO ] running: C:/Program Files/FreeCAD 1.1/bin/freecadcmd.exe C:\Users\BS23-DESKTOP-00038\Downloads\ring_pipeline\ring_pipeline\output\stl\ring_freecad_rp9j5pjf.py
+[s6][INFO ]   [freecad] Executing 5-step plan
+[s6][INFO ]   
+[s6][INFO ]   [freecad] Step 1/5: make_band  # Create the main ring shank with a tapered width from top to bottom.
+[s6][INFO ]   [freecad] Band (tapered D-profile along Z): outer_r=10.349 inner_r=8.500 thick=1.849 w_top=13.159 w_bot=2.373
+[s6][INFO ]   
+[s6][INFO ]   [freecad] Step 2/5: make_prongs  # Place four cylindrical prongs to secure the center stone.
+[s6][INFO ]   [freecad] Prongs_0: base=(-2.08,14.41,4.23) r=0.487 h=2.9153
+[s6][INFO ]   [freecad] Prongs_1: base=(2.08,14.41,4.23) r=0.487 h=2.9153
+[s6][INFO ]   [freecad] Prongs_2: base=(-2.08,14.41,-4.23) r=0.487 h=2.9153
+[s6][INFO ]   [freecad] Prongs_3: base=(2.08,14.41,-4.23) r=0.487 h=2.9153
+[s6][INFO ]   
+[s6][INFO ]   [freecad] Step 3/5: make_halo  # Create the halo frame surrounding the center stone at the girdle level.
+[s6][INFO ]   [freecad] Halo: ox=3.845 oz=5.4287 fh=2.4075
+[s6][INFO ]   
+[s6][INFO ]   [freecad] Step 4/5: place_center_stone  # Place the round center stone for visual reference and fitment.
+[s6][INFO ]   [freecad] CenterStone: centre=(-0.16,11.74,0.00) r=3.045 h=2.7765
+[s6][INFO ]   
+[s6][INFO ]   [freecad] Step 5/5: fuse_all  # Union all components into a single watertight STL file.
+[s6][INFO ]   [freecad] fusing 4 shape(s) ...
+[s6][INFO ]   [freecad] STL written -> output/stl/ring.stl
+[s6][INFO ]   [freecad] done.
+[s6][INFO ]   FreeCAD 1.1.0, Libs: 1.1.0R20260325 (Git shallow)
+[s6][INFO ]   (C) 2001-2026 FreeCAD contributors
+[s6][INFO ]   FreeCAD is free and open-source software licensed under the terms of LGPL2+ license.
+[s6][INFO ]   
+[s6][OK   ] STL written → output/stl/ring.stl  (7,793,258 bytes)
+[s6][OK   ] FreeCAD completed in 1.88s
+[s6][OK   ] result written → output\json\s6_result.json

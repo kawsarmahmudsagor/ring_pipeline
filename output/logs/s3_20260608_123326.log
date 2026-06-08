@@ -1,0 +1,8 @@
+[s3][─────]  Approximate 3D Dimensions ────────────────────────────────
+[s3][INFO ] topology: cathedral
+[s3][OK   ] center_stone  d=3.69mm  h=4.58mm
+[s3][OK   ] prongs  count=6  r=0.487mm
+[s3][OK   ] gallery  h=0.30mm
+[s3][OK   ] band  inner_r=8.50  t=2.11mm
+[s3][OK   ] shoulder  h=1.75mm  w=4.15mm
+[s3][OK   ] written → output/json/s3_approx.json

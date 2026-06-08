@@ -1,0 +1,5 @@
+[s2][─────]  Topology Detection ───────────────────────────────────────
+[s2][INFO ] topology detected: halo_ring
+[s2][OK   ] all required components present
+[s2][OK   ] written → output/json/s2_topology.json
+[s2][INFO ] assembly order: ['band', 'prongs', 'halo', 'center_stone']

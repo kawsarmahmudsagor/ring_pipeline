@@ -1,0 +1,175 @@
+{
+  "ring_style": "halo_ring",
+  "assembly_order": [
+    "band",
+    "prongs",
+    "halo",
+    "center_stone"
+  ],
+  "constraints": [
+    {
+      "rule": "halo.outer_radius > center_stone.radius + 0.8",
+      "fix": "set halo outer radius to stone radius + 1.2"
+    },
+    {
+      "rule": "prong_height >= center_stone_height * 1.05",
+      "fix": "set prong height to stone height * 1.05"
+    },
+    {
+      "rule": "halo sits at stone girdle height",
+      "fix": "set halo Y to stone Y - stone_height * 0.1"
+    }
+  ],
+  "missing_required": [],
+  "approximate_3d": {
+    "head": {
+      "center_stone": {
+        "shape": "round",
+        "diameter_mm": 3.6568,
+        "height_mm": 2.7765,
+        "radius_mm": 3.045,
+        "position": [
+          -0.1627,
+          13.5833,
+          0.0
+        ],
+        "confidence": 1.0
+      },
+      "prongs": {
+        "count": 4,
+        "radius_mm": 0.487,
+        "height_mm": 0.833,
+        "positions": [
+          [
+            -2.0784,
+            14.4098,
+            4.2328
+          ],
+          [
+            2.0784,
+            14.4098,
+            4.2328
+          ],
+          [
+            -2.0784,
+            14.4098,
+            -4.2328
+          ],
+          [
+            2.0784,
+            14.4098,
+            -4.2328
+          ]
+        ],
+        "confidence": 1.0
+      },
+      "halo": {
+        "outer_half_x_mm": 2.834,
+        "outer_half_z_mm": 5.4287,
+        "frame_height_mm": 2.4075,
+        "position": [
+          -0.1627,
+          12.4545,
+          0.0
+        ],
+        "confidence": 1.0
+      },
+      "gallery": {
+        "height_mm": 1.8464,
+        "width_mm": 9.7234,
+        "position": [
+          0.0,
+          11.2719,
+          0.0
+        ],
+        "connects_to_head": true,
+        "connects_to_band": true,
+        "confidence": 0.8
+      },
+      "bridge": {
+        "width_mm": 6.3086,
+        "height_mm": 1.0184,
+        "position": [
+          0.0,
+          10.3487,
+          0.0
+        ],
+        "confidence": 0.8
+      }
+    },
+    "shank": {
+      "band": {
+        "inner_radius_mm": 8.5,
+        "thickness_mm": 1.8487,
+        "outer_radius_mm": 10.3487,
+        "top_width_mm": 13.159,
+        "bottom_width_mm": 2.3734,
+        "confidence": 1.0
+      },
+      "shoulder": {
+        "height_mm": 1.799,
+        "width_mm": 3.712,
+        "depth_mm": 5.5907,
+        "position": [
+          0.0,
+          11.2482,
+          0.0
+        ],
+        "left": {
+          "position": [
+            -1.856,
+            11.175,
+            0.0
+          ],
+          "height_mm": 1.6527,
+          "width_mm": 3.712
+        },
+        "right": {
+          "position": [
+            1.9565,
+            11.2482,
+            0.0
+          ],
+          "height_mm": 1.799,
+          "width_mm": 3.9129
+        },
+        "confidence": 1.0
+      },
+      "side_stones": {
+        "stone_radius_mm": 0.55,
+        "vertical_span_mm": 1.7535,
+        "placement": "band_surface",
+        "confidence": 1.0
+      }
+    }
+  },
+  "metadata": {
+    "side_view_id": 0,
+    "top_view_id": 2,
+    "scale_side_mm_per_px": 0.0659,
+    "scale_top_mm_per_px": 0.0369,
+    "inner_radius_mm": 8.5,
+    "void_centre_px": [
+      255.8939,
+      274.2009
+    ],
+    "void_radius_px": 129.0379,
+    "ring_topology": "halo_ring",
+    "components_found": {
+      "head": {
+        "center_stone": true,
+        "prongs": true,
+        "halo": true,
+        "gallery": true,
+        "bridge": true
+      },
+      "shank": {
+        "band": true,
+        "shoulder": true,
+        "side_stones": true
+      }
+    },
+    "schema_version": "5.0",
+    "stage": "s3_approximate"
+  }
+}

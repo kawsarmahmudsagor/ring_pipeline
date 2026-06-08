@@ -1,0 +1,5 @@
+[s2][─────]  Topology Detection ───────────────────────────────────────
+[s2][INFO ] topology detected: cathedral
+[s2][OK   ] all required components present
+[s2][OK   ] written → output/json/s2_topology.json
+[s2][INFO ] assembly order: ['band', 'gallery', 'shoulder', 'prongs', 'center_stone']

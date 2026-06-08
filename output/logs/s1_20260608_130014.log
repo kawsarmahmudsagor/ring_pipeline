@@ -1,0 +1,20 @@
+[s1][INFO ] side = img0  (explicit)
+[s1][INFO ] top  = img2  (explicit)
+[s1][INFO ] side 18 ann  |  top 20 ann
+[s1][INFO ] void centre=(256,274)  R=129.0px  scale_s=0.06587 mm/px
+[s1][INFO ] band thickness=1.85 mm  outer_r=10.35
+[s1][INFO ] scale_t=0.03692 mm/px  top origin=(254,243)
+[s1][OK   ] band  inner_r=8.5  thickness=1.85
+[s1][WARN ] shoulder y_bot clamped 5.89 -> 10.35
+[s1][WARN ] shoulder y_bot clamped 6.03 -> 10.35
+[s1][OK   ] shoulder  y_mid=11.25  h=1.80  ann=2
+[s1][OK   ] center_stone  pos=(-0.16,13.58,0.00)  h=2.78
+[s1][OK   ] prongs  count=4  Y=14.41
+[s1][WARN ] gallery span clamped [7.23,12.94] -> [10.35,12.20]
+[s1][OK   ] gallery  y_mid=11.27  ann=2
+[s1][WARN ] bridge y clamped 8.75 -> 10.35
+[s1][OK   ] bridge  y=10.35
+[s1][OK   ] halo  y_mid=12.45
+[s1][OK   ] side_stones  y_mid=11.23
+[s1][OK   ] written → output/json/s1_components.json
+[s1][INFO ] topology: halo_ring
