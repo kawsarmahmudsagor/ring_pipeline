@@ -18,8 +18,9 @@ TOOLS = {
 
     "make_band": {
         "description": (
-            "Create the ring band (shank) as a rounded D-profile lofted annulus. "
-            "The band is centred at the origin, lies in the XY plane, and the finger goes along the Z axis."
+            "Create the ring band (shank) as a lofted annulus. "
+            "The band is centred at the origin, lies in the XY plane, and the finger goes along the Z axis. "
+            "Pass shape_hints (derived by the pipeline from COCO annotations) to control the cross-section profile."
         ),
         "params": [
             {"name": "inner_radius_mm",  "type": "float", "required": True,
@@ -30,6 +31,15 @@ TOOLS = {
              "doc": "Band width at the top (near head). Defaults to bottom_width_mm."},
             {"name": "bottom_width_mm",  "type": "float", "required": False,
              "doc": "Band width at the bottom. If equal to top_width_mm, produces a uniform band."},
+            {"name": "shape_hints",      "type": "dict",  "required": False,
+             "doc": (
+                 "Per-ring geometry hints injected by Stage 4b. Keys: "
+                 "profile ('comfort'|'flat'|'knife'), "
+                 "taper_ratio (top_width/bottom_width), "
+                 "num_profile_pts (24|32|48), "
+                 "t_side_frac (0.15–0.45 inner-edge blend fraction). "
+                 "Copy verbatim from solved_3d.shank.band._shape_hints."
+             )},
             {"name": "label",            "type": "str",   "required": False,
              "doc": "FreeCAD object label. Default: 'Band'."},
         ],
@@ -40,17 +50,26 @@ TOOLS = {
 
     "make_prongs": {
         "description": (
-            "Place cylindrical prongs around the centre stone. "
-            "Each prong is a cylinder that rises from the band top surface."
+            "Place prongs around the centre stone. "
+            "Prong style (cathedral/tulip/claw/round), taper, and flare are "
+            "controlled by shape_hints derived from COCO annotations."
         ),
         "params": [
-            {"name": "positions",   "type": "list[list[float]]", "required": True,
+            {"name": "positions",    "type": "list[list[float]]", "required": True,
              "doc": "[[x, y, z], ...] base-centre of each prong in mm. Y is up."},
-            {"name": "radius_mm",   "type": "float", "required": True,
-             "doc": "Prong wire radius (mm)."},
-            {"name": "height_mm",   "type": "float", "required": True,
+            {"name": "radius_mm",    "type": "float", "required": True,
+             "doc": "Prong base radius (mm)."},
+            {"name": "height_mm",    "type": "float", "required": True,
              "doc": "Prong height from base to tip (mm)."},
-            {"name": "label",       "type": "str",   "required": False,
+            {"name": "shape_hints",  "type": "dict",  "required": False,
+             "doc": (
+                 "Per-ring prong hints from Stage 4b. Keys: "
+                 "style ('cathedral'|'tulip'|'claw'|'round'), "
+                 "taper (tip_radius/base_radius, 0.5–1.0), "
+                 "flare_angle_deg (outward lean of prong axis). "
+                 "Copy verbatim from solved_3d.head.prongs._shape_hints."
+             )},
+            {"name": "label",        "type": "str",   "required": False,
              "doc": "Base label; each prong gets a numeric suffix."},
         ],
         "freecad_fn": "make_prongs",

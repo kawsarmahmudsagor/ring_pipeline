@@ -47,6 +47,7 @@ from stages.s1_extract     import extract  as s1_run
 from stages.s2_topology    import run      as s2_run
 from stages.s3_approximate import run      as s3_run
 from stages.s4_solver      import run      as s4_run
+from stages.s4b_validate   import run      as s4b_run
 from stages.s5_planner     import run      as s5_run
 from stages.s6_execute     import run      as s6_run
 
@@ -74,12 +75,13 @@ def run_pipeline(args) -> dict:
     stop_after = args.stop_after  # e.g. "s3" → run s1 s2 s3 then stop
 
     # Paths for all intermediate JSON files
-    s1_out  = f"{JSON_DIR}/s1_components.json"
-    s2_out  = f"{JSON_DIR}/s2_topology.json"
-    s3_out  = f"{JSON_DIR}/s3_approx.json"
-    s4_out  = f"{JSON_DIR}/s4_solved.json"
-    s5_out  = f"{JSON_DIR}/s5_plan.json"
-    stl_out = args.out_stl or f"{STL_DIR}/ring.stl"
+    s1_out   = f"{JSON_DIR}/s1_components.json"
+    s2_out   = f"{JSON_DIR}/s2_topology.json"
+    s3_out   = f"{JSON_DIR}/s3_approx.json"
+    s4_out   = f"{JSON_DIR}/s4_solved.json"
+    s4b_out  = f"{JSON_DIR}/s4b_validated.json"
+    s5_out   = f"{JSON_DIR}/s5_plan.json"
+    stl_out  = args.out_stl or f"{STL_DIR}/ring.stl"
 
     results = {}
 
@@ -140,6 +142,23 @@ def run_pipeline(args) -> dict:
     if stop_after == "s4":
         return _finish(results, t_start, stop_after, s4_out)
 
+    # ── Stage 4b: Annotation-anchored validator ───────────────────────────────
+    print(_hline("─"))
+    print("  Stage 4b/ 6  —  Annotation-Anchored Validator")
+    print(_hline("─"))
+    log4b = StageLogger("s4b", LOG_DIR)
+    t = time.time()
+    results["s4b"] = s4b_run(
+        in_path   = s4_out,
+        coco_path = args.coco,
+        out_path  = s4b_out,
+        log       = log4b,
+    )
+    log4b.close()
+    print(f"  ✓  s4b done ({time.time()-t:.1f}s)\n")
+    if stop_after == "s4b":
+        return _finish(results, t_start, stop_after, s4b_out)
+
     # ── Stage 5: LLM CAD planner ──────────────────────────────────────────────
     print(_hline("─"))
     print("  Stage 5 / 6  —  CAD Planning Agent (LLM)")
@@ -148,7 +167,7 @@ def run_pipeline(args) -> dict:
     log5 = StageLogger("s5", LOG_DIR)
     t = time.time()
     results["s5"] = s5_run(
-        in_path  = s4_out,
+        in_path  = s4b_out,
         out_path = s5_out,
         model    = args.model,
         stl_path = stl_out,

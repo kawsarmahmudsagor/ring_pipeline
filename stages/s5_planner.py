@@ -80,6 +80,13 @@ RULES
 5. Use only the parameter names listed in the tool catalogue — no extra keys.
 6. All numeric values must be plain JSON numbers (no units, no strings).
 7. Do not create any geometry not present in the solved_3d schema.
+8. SHAPE HINTS — this is critical for dynamic geometry:
+   - For make_band: if solved_3d.shank.band contains a "_shape_hints" key,
+     copy its value verbatim into the "shape_hints" parameter of make_band.
+   - For make_prongs: if solved_3d.head.prongs contains a "_shape_hints" key,
+     copy its value verbatim into the "shape_hints" parameter of make_prongs.
+   These hints encode per-ring profile and prong style derived from annotations.
+   Omitting them will produce identical geometry for every ring — do not omit them.
 """
 
 USER_PROMPT_TEMPLATE = """\

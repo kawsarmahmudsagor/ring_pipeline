@@ -33,7 +33,7 @@ STL_DIR         = "output/stl"
 LOG_DIR         = "output/logs"
 
 # ── Pipeline stage keys (used by --stop-after) ────────────────────────────────
-STAGES = ["s1", "s2", "s3", "s4", "s5", "s6"]
+STAGES = ["s1", "s2", "s3", "s4", "s4b", "s5", "s6"]
 
 # ── Confidence thresholds ─────────────────────────────────────────────────────
 # Components with confidence below this are treated as inferred, not measured.
